@@ -10,6 +10,19 @@ fuentes del sistema, tarjetas reutilizables y un único punto de quiebre a 768 p
 | **Sprint** | Sprint 3 (TF) · TS19 |
 | **Backend** | `Agrocrew-backend` (Swagger en `http://localhost:8080/swagger-ui.html`) |
 
+## Equipo y usuarios de GitHub
+
+Cada integrante trabaja con su propio usuario de GitHub, de modo que sus commits se ven con su nombre de usuario en la pestaña **Commits** del repositorio.
+
+| Integrante | Usuario GitHub | Qué hizo |
+|---|---|---|
+| Adrian Eduardo Estrada Ochoa | `Eduarslost` | Manejo de errores HTTP, traducciones y utilidades de apoyo de la interfaz (rama `main`). |
+| Axel Yerico De La Cruz Huamán | `Axlyeri` | Componentes reutilizables, cabecera, pie, estilos globales y logo (rama `main`). |
+| José Martín Rivera Zelaya | `jorize04` | Integración de los módulos de la aplicación (rama `main`). |
+| Mauricio Leonardo Valverde Barrera | `miejoma` | Autenticación, dashboard por zona y administración (rama `frontend-actualizacion`). |
+| Ronaldo Torres Lizana | `Rocko6944` | Base del proyecto, servicios transversales, notificaciones, reportes y validaciones (rama `main`). |
+| Saul Lujan Chu | `Saullujan` | Predios, evaluaciones, alertas, mapa de riesgo y gestión de cultivos (ramas `saul-evaluaciones` y `main`). |
+
 ## Requisitos
 
 - Node.js 22 o superior (probado con Node 24) y npm.
@@ -81,7 +94,7 @@ src/
 
 ## Módulos del equipo
 
-El proyecto se sube al repositorio por módulos, repartidos entre el equipo:
+El proyecto se subió al repositorio por módulos, repartidos entre el equipo:
 
 | Orden | Módulo | Contenido |
 |---|---|---|
@@ -92,8 +105,7 @@ El proyecto se sube al repositorio por módulos, repartidos entre el equipo:
 | 5 | Evaluaciones | Evaluar, resultado, ranking, factores, rentabilidad, historial, alertas y mapa de riesgo |
 | 6 | Dashboard y Admin | Dashboard por zona y administración de usuarios, cultivos y datos económicos |
 
-Antes de subir cambios: `git pull origin main`. Mientras falten módulos, `npm run build` no compila porque las rutas
-de `app.routes.ts` apuntan a pantallas que todavía no están en el repositorio.
+Antes de subir cambios: `git pull origin main`. Los seis módulos ya están integrados en `main`.
 
 ## Pantallas y rutas
 
